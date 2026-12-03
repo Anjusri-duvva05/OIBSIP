@@ -1,0 +1,38 @@
+# OIBSIP – Data Cleaning Project
+
+## Task 3: Data Cleaning
+
+### Project Overview
+This project focuses on identifying and correcting data quality issues using Python and Pandas.
+
+### Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Google Colab
+
+### Operations Performed
+1. Identified missing values.
+2. Handled missing values using median and mode imputation.
+3. Detected and removed duplicate records.
+4. Standardised inconsistent gender values.
+5. Converted date columns into datetime format.
+6. Detected outliers using the IQR method.
+7. Corrected an unrealistic age value and retained the salary outlier for verification.
+8. Exported the cleaned dataset as a CSV file.
+
+### Before and After Results
+
+| Metric | Before | After |
+|---|---:|---:|
+| Rows | 10 | 9 |
+| Columns | 5 | 5 |
+| Missing Values | 5 | 0 |
+| Duplicate Rows | 1 | 0 |
+
+### Project Files
+- `OIBSIP_Task3_Data_Cleaning.ipynb` – Python notebook containing the complete analysis.
+- `OIBSIP_Task3_Cleaned_Data.csv` – Final cleaned dataset.
+
+### Conclusion
+Successfully cleaned and validated the customer dataset using Python. The final dataset contains 9 records with no missing values or duplicate rows.
